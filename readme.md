@@ -133,6 +133,9 @@
 
 ### Web Archivers and Indexers
 - [dn](https://github.com/dosyago/dn) - Archive and index pages you browse for offline viewing and search, implemented using the `Fetch` domain's interceptions, and works with any Chromium-based browser.
+
+### Spatial Intelligence
+- [RuView](https://github.com/ruvnet/RuView) - Turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection.
   
 ---
 
